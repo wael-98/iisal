@@ -1,6 +1,6 @@
 // عامل الخدمة: يخزّن واجهة التطبيق ليفتح بسرعة ويعمل كتطبيق مثبّت.
 // لا يخزّن أي طلب /api (بيانات المستخدم دائمًا من الخادم).
-const CACHE = 'iisal-v1';
+const CACHE = 'iisal-v2';
 const SHELL = ['/', '/index.html', '/styles.css', '/app.js', '/i18n.js', '/manifest.webmanifest', '/icons/icon.svg',
   '/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2', '/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2', '/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2'];
 
