@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>إيصال | iisal</title>
+  <meta name="description" content="إيصال: شحنات موثّقة الهوية برقم الجوال ورمز استلام للمستلم">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="إيصال">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/home"><img src="/icons/icon.svg" alt="" width="32" height="32"><span data-t="app">إيصال</span></a>
+    <span class="dev-badge" id="devBadge" hidden data-t="dev_badge"></span>
+    <span class="spacer"></span>
+    <button class="ghost small" id="langBtn" type="button">English</button>
+  </header>
+  <main id="view" class="view" aria-live="polite"></main>
+  <nav class="bottomnav" id="nav" hidden></nav>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript>هذا التطبيق يحتاج تفعيل JavaScript.</noscript>
+</body>
+</html>
